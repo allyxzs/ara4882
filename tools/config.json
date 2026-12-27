@@ -1,0 +1,33 @@
+{
+ "n": 4882,
+ "name": "Capsule Wardrobe Chronicler",
+ "function": "capsule wardrobe chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#56cfe1",
+ "layout": "atelier",
+ "port": 48820,
+ "defaults": [
+  36.0,
+  9.0,
+  3.0,
+  7.0
+ ],
+ "result": [
+  27.0,
+  3.86,
+  30.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (capsule wardrobe pieces)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"26\" y=\"26\" width=\"30\" height=\"30\" rx=\"8\" fill=\"none\" stroke=\"#56cfe1\" stroke-width=\"6\"/><rect x=\"64\" y=\"26\" width=\"30\" height=\"30\" rx=\"8\" fill=\"#56cfe1\"/><rect x=\"26\" y=\"64\" width=\"30\" height=\"30\" rx=\"8\" fill=\"#56cfe1\" opacity=\"0.55\"/><rect x=\"64\" y=\"64\" width=\"30\" height=\"30\" rx=\"8\" fill=\"none\" stroke=\"#56cfe1\" stroke-width=\"6\"/></svg>"
+}
